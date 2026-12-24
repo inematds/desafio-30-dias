@@ -29,6 +29,8 @@ Cada día tiene una tarea de 30 a 60 minutos, con casillas para marcar. Las meta
 
 ## Qué incluye el kit
 
+Este kit te ayuda a pasar, en 30 tareas cortas, de la primera conversación con alguien que ya conoces a un caso de estudio con resultados medidos y al envío de tu primera propuesta pagada.
+
 | Archivo | Para qué sirve |
 |---|---|
 | [`plano/semana-1.md`](plano/semana-1.md) a [`semana-4.md`](plano/semana-4.md) | los 30 días, uno por uno, con tarea, tiempo y "listo cuando" |

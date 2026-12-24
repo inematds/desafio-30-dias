@@ -59,6 +59,25 @@ Abra pela importação para as colunas não virarem uma só:
 
 Para o placar ler, salve de novo como CSV com as mesmas 6 colunas. O placar aceita vírgula ou ponto e vírgula como separador e a marca invisível que o Excel às vezes grava no início do arquivo: **testado em 07/12/2026** com arquivos montados nesses dois formatos (`--teste`). A ida e volta real pelo Excel e pelo Google Sheets não foi testada aqui; se o placar recusar o arquivo, ele diz qual é o problema (cabeçalho, dia faltando ou número inválido). Prefere papel? Imprima os 4 arquivos do plano e marque as caixas à mão; o placar é opcional.
 
+## O que vem no kit
+
+Este kit serve para guiar você, em 30 tarefas curtas, da primeira conversa com quem já conhece até um caso medido e a sua primeira proposta paga enviada. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Plano dos 30 dias](plano/)**: mostra a tarefa de cada dia, com tempo, caixas para marcar e o "pronto quando", em 4 semanas com uma meta cada.
+- **[Roteiro da conversa de descoberta](roteiros/conversa-de-descoberta.md)**: traz as 5 perguntas, o que dizer em cada um dos 5 níveis do quanto a pessoa entende do próprio problema e uma ficha para copiar.
+- **[Mensagens de primeiro contato](modelos/mensagem-primeiro-contato.md)**: traz convites prontos para WhatsApp e e-mail, um segundo toque e a resposta para o "sim" e para o "não".
+- **[Modelo de estudo de caso](modelos/estudo-de-caso.md)**: organiza em uma página o problema, como você mediu, o antes e depois, o que não funcionou e o depoimento.
+- **[Pedido de depoimento e de indicação](modelos/pedido-de-indicacao.md)**: traz os textos para pedir depoimento e indicação, e a lista de permissões para publicar o caso.
+- **[Mapa de automações por nicho](mapa/automacoes-por-nicho.md)**: lista 8 tipos de negócio com 3 automações simples cada, a dor, a pergunta a fazer e o que medir.
+
+**O que vem junto**
+
+- **[Planilha de acompanhamento](planilha/acompanhamento.csv)**: traz os 30 dias já listados, com colunas para marcar o que fez, os convites, as conversas e as observações.
+- **[Placar do desafio](ferramentas/placar.py)**: lê a planilha e mostra os dias feitos por semana, os convites, as conversas e o próximo marco. Precisa de Python 3.
+- **[Exemplo completo (fictício)](exemplo/)**: mostra os 30 dias preenchidos numa clínica inventada, do nicho à proposta, com a planilha, o placar e as contas de preço.
+
 ## O processo, do início ao fim
 
 🧠 = você faz · ⚙️ = o script faz · 🤖 = o assistente de IA ajuda (opcional)

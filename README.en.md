@@ -29,6 +29,8 @@ Each day has a 30-to-60-minute task, with boxes to check. The goals (20 contacts
 
 ## What's in the kit
 
+This kit helps you go from your first conversation with someone you already know to a case study with measured results and your first paid proposal sent, all in 30 short tasks.
+
 | File | What it's for |
 |---|---|
 | [`plano/semana-1.md`](plano/semana-1.md) to [`semana-4.md`](plano/semana-4.md) | the 30 days, one by one, with task, time, and "done when" |
