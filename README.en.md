@@ -27,6 +27,14 @@ For people who already know how to build an automation or use an AI assistant bu
 
 Each day has a 30-to-60-minute task, with boxes to check. The goals (20 contacts, 8 conversations) are the challenge's targets, not statistics: they're there so you have a number to chase.
 
+## How much it costs
+
+The guide and the kit are free, and the kit doesn't charge for use. You only spend on the AI you choose to use for help and on the automation tool you pick for the pilot. They may have a subscription or usage-based pricing: check the price on the official website.
+
+- **🧠 AI:** It's optional. An AI assistant can help you choose the niche and adapt the invite (the ready-made prompt is in this guide), build the pilot, and write the case study. It uses your plan's limit.
+- **⚙️ Software, no AI:** The scoreboard reads your spreadsheet and shows the days done, the invites, and the conversations. It runs on your computer with Python 3, with no AI and no cost.
+- **🔌 External service:** The kit doesn't call any external service. The tool you choose for the client's automation may charge by the month or by usage.
+
 ## What's in the kit
 
 This kit helps you go from your first conversation with someone you already know to a case study with measured results and your first paid proposal sent, all in 30 short tasks.

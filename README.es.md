@@ -27,6 +27,14 @@ Para quien ya sabe armar una automatización o usar un asistente de IA, pero nun
 
 Cada día tiene una tarea de 30 a 60 minutos, con casillas para marcar. Las metas (20 contactos, 8 conversaciones) son del desafío, no una estadística: sirven para que tengas un número que perseguir.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el kit no cobra por uso. Solo gastas en la IA que quieras usar como ayuda y en la herramienta de automatización que elijas para el piloto. Pueden tener suscripción o cobro por uso: revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Es opcional. La IA puede ayudarte a elegir el nicho y adaptar la invitación (pedido listo en la guía), armar el piloto y escribir el caso. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El marcador lee tu hoja de cálculo y muestra los días hechos, las invitaciones y las conversaciones. Corre en tu computadora con Python 3, sin IA y sin costo.
+- **🔌 Servicio externo:** El kit no llama a ningún servicio externo. La herramienta que elijas para la automatización del cliente puede cobrar por mes o por uso.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a pasar, en 30 tareas cortas, de la primera conversación con alguien que ya conoces a un caso de estudio con resultados medidos y al envío de tu primera propuesta pagada.

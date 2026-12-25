@@ -59,6 +59,14 @@ Abra pela importação para as colunas não virarem uma só:
 
 Para o placar ler, salve de novo como CSV com as mesmas 6 colunas. O placar aceita vírgula ou ponto e vírgula como separador e a marca invisível que o Excel às vezes grava no início do arquivo: **testado em 07/12/2026** com arquivos montados nesses dois formatos (`--teste`). A ida e volta real pelo Excel e pelo Google Sheets não foi testada aqui; se o placar recusar o arquivo, ele diz qual é o problema (cabeçalho, dia faltando ou número inválido). Prefere papel? Imprima os 4 arquivos do plano e marque as caixas à mão; o placar é opcional.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o kit não cobra por uso. Você só gasta com a IA que quiser usar como ajuda e com a ferramenta de automação que escolher para o piloto. Elas podem ter assinatura ou cobrança por uso: confira o preço no site oficial.
+
+- **🧠 IA:** É opcional. A IA pode ajudar a escolher o nicho e adaptar o convite (pedido pronto no guia), montar o piloto e escrever o caso. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O placar lê a sua planilha e mostra os dias feitos, os convites e as conversas. Roda no seu computador com Python 3, sem IA e sem custo.
+- **🔌 Serviço externo:** O kit não chama nenhum serviço externo. A ferramenta que você escolher para a automação do cliente pode cobrar por mês ou por uso.
+
 ## O que vem no kit
 
 Este kit serve para guiar você, em 30 tarefas curtas, da primeira conversa com quem já conhece até um caso medido e a sua primeira proposta paga enviada. Para isso, você recebe:
